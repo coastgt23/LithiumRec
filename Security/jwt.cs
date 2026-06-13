@@ -8,7 +8,7 @@ namespace DeluxeNET.Security
 {
     public class jwt
     {
-        private readonly string _key = "CHANGE ME!";
+        private readonly string _key = "goongoon565656";
 
         public string GenerateToken(string userId)
         {

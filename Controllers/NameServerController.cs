@@ -8,7 +8,7 @@ namespace DeluxeNET.Controllers
     [ApiController]
     public class NameServerController : ControllerBase
     {
-        private string BaseURL = "https://localhost";
+        private string BaseURL = "http://localhost:443";
 
         [HttpGet]
         public ActionResult<NameServerModel> NameServer()

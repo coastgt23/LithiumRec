@@ -1,5 +1,5 @@
 {
-  "ShareBaseUrl": "https://localhost{0}",
+  "ShareBaseUrl": "http://localhost:443",
   "LevelProgressionMaps": [
     {
       "Level": 1,

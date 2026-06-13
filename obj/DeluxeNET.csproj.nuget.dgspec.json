@@ -14,13 +14,15 @@
         "outputPath": "C:\\Users\\fgdgf\\Downloads\\RecRoom-2025-Server\\RecRoom-2025-Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "C:\\Users\\fgdgf\\Downloads\\NuGet.Config",
           "C:\\Users\\fgdgf\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.bepinex.dev/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
